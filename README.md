@@ -1,13 +1,13 @@
 # QA Portfolio – Olukunle Majekodunmi
 
-This repository demonstrates my hands-on experience in manual testing of fintech-style applications.
+This portfolio demonstrates my hands-on experience testing fintech-style applications.
 
 ## Scope
-- Authentication (Login/Signup)
-- Fund transfer
+- User authentication (login/signup)
+- Fund transfers
 - Payment processing
 
-## Testing Types
+## Testing Performed
 - Functional Testing
 - Regression Testing
 - API Testing
@@ -19,7 +19,6 @@ This repository demonstrates my hands-on experience in manual testing of fintech
 
 ## Artifacts
 - Test Plan
-- Test Cases (50+)
-- Bug Reports (10+)
+- 40+ Test Cases
+- 10+ Bug Reports
 - API Testing Collection
-
